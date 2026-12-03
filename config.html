@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Config · Asas do Pantanal</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2e5e3a">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-linha">
+      <a class="marca" href="index.html">Asas do Pantanal</a>
+      <span id="status-rede" class="status">Online</span>
+    </div>
+
+    <nav class="menu">
+      <a href="index.html">Avistamentos</a>
+      <a href="registrar.html">Registrar</a>
+      <a href="especies.html">Espécies</a>
+      <a href="config.html" aria-current="page">Config</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Preferências</h1>
+    <p id="aviso"></p>
+
+    <section class="card">
+      <label>
+        Tema
+        <select id="tema">
+          <option value="claro">Claro</option>
+          <option value="escuro">Escuro</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="card">
+      <p>Receba um aviso quando registrar uma espécie nova.</p>
+      <button type="button" id="btn-notificacoes">Ativar notificações</button>
+    </section>
+
+    <section class="card">
+      <p>Apaga todos os avistamentos deste aparelho.</p>
+      <button type="button" id="btn-apagar" class="perigo">Apagar tudo</button>
+    </section>
+  </main>
+
+  <script src="db.js"></script>
+  <script src="nativos.js"></script>
+  <script src="shell.js"></script>
+  <script src="config.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espécies · Asas do Pantanal</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2e5e3a">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-linha">
+      <a class="marca" href="index.html">Asas do Pantanal</a>
+      <span id="status-rede" class="status">Online</span>
+    </div>
+
+    <nav class="menu">
+      <a href="index.html">Avistamentos</a>
+      <a href="registrar.html">Registrar</a>
+      <a href="especies.html" aria-current="page">Espécies</a>
+      <a href="config.html">Config</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Guia de espécies</h1>
+    <p id="total-especies" class="card">Você já viu <strong>0</strong> espécies.</p>
+
+    <ul id="lista-especies" class="lista">
+      <li class="vazio">Carregando guia...</li>
+    </ul>
+  </main>
+
+  <script src="db.js"></script>
+  <script src="shell.js"></script>
+  <script src="especies.js"></script>
+</body>
+</html>

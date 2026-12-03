@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrar · Asas do Pantanal</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2e5e3a">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-linha">
+      <a class="marca" href="index.html">Asas do Pantanal</a>
+      <span id="status-rede" class="status">Online</span>
+    </div>
+    <nav class="menu">
+      <a href="index.html">Avistamentos</a>
+      <a href="registrar.html" aria-current="page">Registrar</a>
+      <a href="especies.html">Espécies</a>
+      <a href="config.html">Config</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Registrar avistamento</h1>
+
+    <form id="form-avistamento" class="card">
+      <label>
+        Espécie
+        <input name="especie" list="sugestoes-especies" required pattern=".*\S.*" title="Informe o nome da espécie" autocomplete="off">
+        <datalist id="sugestoes-especies"></datalist>
+      </label>
+
+      <label>
+        Quantidade
+        <input name="quantidade" type="number" min="1" value="1" required>
+      </label>
+
+      <label>
+        Comportamento
+        <select name="comportamento">
+          <option value="pousada">Pousada</option>
+          <option value="voando">Voando</option>
+          <option value="alimentando">Alimentando</option>
+          <option value="cantando">Cantando</option>
+          <option value="ninho">No ninho</option>
+        </select>
+      </label>
+
+      <label>
+        Observação
+        <textarea name="observacao" rows="3"></textarea>
+      </label>
+
+      <div>
+        <button type="button" id="btn-localizacao" class="secundario">Usar minha localização</button>
+        <p id="aviso" class="vazio">Localização não informada.</p>
+      </div>
+
+      <button type="submit">Salvar</button>
+    </form>
+  </main>
+  <script src="db.js"></script>
+  <script src="nativos.js"></script>
+  <script src="shell.js"></script>
+  <script src="registrar.js"></script>
+</body>
+</html>

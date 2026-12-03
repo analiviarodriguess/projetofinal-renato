@@ -1,0 +1,167 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f1e8;
+  color: #333;
+}
+
+.topo {
+  background-color: #2e5e3a;
+  color: white;
+  padding: 10px 15px;
+}
+
+.topo-linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.marca {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.status {
+  background-color: white;
+  color: #2e5e3a;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+.status.offline {
+  background-color: #8a5a2b;
+  color: white;
+}
+
+.menu {
+  margin-top: 10px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-right: 12px;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+h1 {
+  color: #2e5e3a;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+}
+
+.vazio {
+  color: gray;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button,
+.botao {
+  display: inline-block;
+  background-color: #2e5e3a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.card button {
+  margin-right: 5px;
+}
+
+.secundario {
+  background-color: #8a5a2b;
+}
+
+.perigo {
+  background-color: #b3261e;
+}
+
+body.escuro {
+  background-color: #1e1e1e;
+  color: #ddd;
+}
+
+.escuro h1 {
+  color: #8fc79a;
+}
+
+.escuro .card {
+  background-color: #2b2b2b;
+  border-color: #444;
+}
+
+.escuro .card a {
+  color: #8fc79a;
+}
+
+.escuro input,
+.escuro select,
+.escuro textarea {
+  background-color: #333;
+  color: #ddd;
+  border: 1px solid #555;
+}
+
+@media (max-width: 600px) {
+  .marca {
+    font-size: 18px;
+  }
+
+  .menu a {
+    display: inline-block;
+    margin-bottom: 5px;
+  }
+
+  main {
+    padding: 10px;
+  }
+}
